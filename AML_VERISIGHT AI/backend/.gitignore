@@ -1,0 +1,14 @@
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore local upload folders
+.uploads/
+uploads/
+
+# Ignore your virtual environment (if you have one inside here)
+venv/
+.venv/
+
+# Ignore environment variables containing keys/secrets
+.env
